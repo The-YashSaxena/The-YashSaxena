@@ -1,12 +1,24 @@
-- 👋 Hi, I’m @The-YashSaxena
-- 👀 I’m interested in software development ...
-- 🌱 I’m currently learning  computer languages...
-- 💞️ I’m looking to collaborate on projects...
-- 📫 How to reach me : just mail me 😉...
-- 😄 Pronouns: he/him...
-- ⚡ Fun fact: I love debugging code for now —it feels like solving a puzzle! ...
+# Hi, I'm Yash Saxena 👋
 
-<!---
-The-YashSaxena/The-YashSaxena is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+I'm a BCA student, an aspiring agentic coder, and a freelance web developer. I build clean, fast websites for small businesses, and I use AI coding tools to ship them well.
+
+## 🛠️ Skills
+
+- **Comfortable with:** HTML, CSS, JavaScript, Git & GitHub, Netlify, AI coding tools
+- **Learning:** Python, C, C++
+
+## 🚀 Featured projects
+
+| Project | What it is | Live |
+| --- | --- | --- |
+| **Daily Rhythm** | Habit tracker that scores daily goals in points, with weekday schedules and weekly history | [daily-rhythmm.netlify.app](https://daily-rhythmm.netlify.app) |
+| **The Vintage Cafe** *(sample project)* | Website concept for a cafe, built as a sample of my work | [thevintagecafee.netlify.app](https://thevintagecafee.netlify.app) |
+| **Silent Steps** | Online shoe store front end | [aquamarine-gecko-3447fd.netlify.app](https://aquamarine-gecko-3447fd.netlify.app) |
+
+## 💼 Experience
+
+**6 months at an e-commerce company** doing product cataloging and marketing. It taught me how online stores really work, from product listings to getting them in front of customers.
+
+## 🤝 Let's work together
+
+Need a website for your business? Feel free to reach out through GitHub.

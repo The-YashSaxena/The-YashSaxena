@@ -13,7 +13,7 @@ I'm a BCA student, an aspiring agentic coder, and a freelance web developer. I b
 | --- | --- | --- |
 | **Daily Rhythm** | Habit tracker that scores daily goals in points, with weekday schedules and weekly history | [daily-rhythmm.netlify.app](https://daily-rhythmm.netlify.app) |
 | **The Vintage Cafe** *(sample project)* | Website concept for a cafe, built as a sample of my work | [thevintagecafee.netlify.app](https://thevintagecafee.netlify.app) |
-| **Silent Steps** | Online shoe store front end | [aquamarine-gecko-3447fd.netlify.app](https://aquamarine-gecko-3447fd.netlify.app) |
+| **Resume Website** | My personal resume site: skills, projects and experience | [resumedeploy.netlify.app](https://resumedeploy.netlify.app) |
 
 ## 💼 Experience
 
